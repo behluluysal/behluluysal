@@ -1,13 +1,15 @@
-# Behlül UYSAL
+![Behlül UYSAL — I write code and keep entropy at acceptable levels.](./entropy.svg)
 
-I'm a software engineer at Rönesans Holding. Most of my work is in C# and .NET, from enterprise applications to the systems we use to review and deploy them.
+### How I think about software
 
-### A question I like to ask in code review
+I’m a software engineer in Istanbul. I spend most of my time in C# and .NET, usually somewhere between application code, a database and a deployment pipeline.
 
-*Does the new test fail on the old code?*
+I like asking small questions that change the design.
 
-For a bug fix, I want to see both runs. The first tells me we can reproduce the problem. The second tells me what changed.
+- **What happens if this runs twice?** I like my retries boring.
+- **Would this test have failed before the fix?** For a regression test, that’s the first run I want to see.
+- **Can the next engineer work this out without me?** Sometimes the answer is a better error message. Sometimes it’s less code.
 
-I built **CyberSight** for our GitLab workflow. It compares merge requests with Jira issues, flags bugs and security risks, and can add regression tests to the branch. We use it across 20 repositories.
+I enjoy building tools for other engineers. My favourite part is finding out which steps we can remove altogether.
 
-[Selected work](https://behluluysal.github.io/#work) · [Experience](https://behluluysal.github.io/#history) · [LinkedIn](https://www.linkedin.com/in/behluluysal/) · [CV](https://behluluysal.github.io/assets/cv-en-last.pdf)
+[Website](https://behluluysal.github.io/) · [LinkedIn](https://www.linkedin.com/in/behluluysal/)
